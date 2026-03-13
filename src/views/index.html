@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <link rel="stylesheet" type="text/css" href="../public/css/styles.css">
+
+
+    <title>Contador de dinheiro</title>
+  </head>
+  <body>
+   <div class="container">
+  <!-- Moedas organizadas em grid de 2 colunas -->
+  <div class="grid">
+    <div>
+      <span class="span-s">R$ 0,05</span>
+      <input id="5cent" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 0,10</span>
+      <input id="10cent" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 0,25</span>
+      <input id="25cent" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 0,50</span>
+      <input id="50cent" class="input-s" type="number" />
+    </div>
+    <!-- Continue o padrão para as outras moedas -->
+    <div>
+      <span class="span-s">R$ 1</span>
+      <input id="real" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 2</span>
+      <input id="doisreais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 5</span>
+      <input id="cincoreais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 10</span>
+      <input id="dezreais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 20</span>
+      <input id="20reais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 50</span>
+      <input id="50reais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 100</span>
+      <input id="100reais" class="input-s" type="number" />
+    </div>
+    <div>
+      <span class="span-s">R$ 200</span>
+      <input id="200reais" class="input-s" type="number" />
+    </div>
+  </div>
+
+  <button id="btnAdicionar">Adicionar</button>
+  <p>Valor: R$ <span id="valor">0,00</span></p>
+  <ul id="info"></ul>
+  <button id="btnReset">Resetar</button>
+</div>
+
+    <script src="../public/js/renderer.js"></script>
+  </body>
+</html>
