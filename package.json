@@ -61,7 +61,7 @@
     "buffer": "^5.7.1",
     "buffer-crc32": "^0.2.13",
     "buffer-from": "^1.1.2",
-    "cacache": "^16.1.3",
+    "cacache": "^20.0.3",
     "cacheable-lookup": "^5.0.4",
     "cacheable-request": "^7.0.4",
     "chalk": "^4.1.2",
@@ -136,7 +136,7 @@
     "homedir-polyfill": "^1.0.3",
     "hosted-git-info": "^2.8.9",
     "http-cache-semantics": "^4.2.0",
-    "http-proxy-agent": "^5.0.0",
+    "http-proxy-agent": "^8.0.0",
     "http2-wrapper": "^1.0.3",
     "https-proxy-agent": "^5.0.1",
     "humanize-ms": "^1.2.1",
@@ -173,7 +173,7 @@
     "log-symbols": "^4.1.0",
     "lowercase-keys": "^2.0.0",
     "lru-cache": "^7.18.3",
-    "make-fetch-happen": "^10.2.1",
+    "make-fetch-happen": "^15.0.4",
     "map-age-cleaner": "^0.1.3",
     "matcher": "^3.0.0",
     "mem": "^4.3.0",
@@ -283,7 +283,7 @@
     "sumchecker": "^3.0.1",
     "supports-color": "^7.2.0",
     "supports-preserve-symlinks-flag": "^1.0.0",
-    "tar": "^6.2.1",
+    "tar": "^7.5.11",
     "temp": "^0.9.4",
     "through": "^2.3.8",
     "to-regex-range": "^5.0.1",
@@ -313,7 +313,7 @@
     "yocto-queue": "^0.1.0"
   },
   "devDependencies": {
-    "electron": "^31.0.0",
+    "electron": "^35.7.5",
     "electron-builder": "^26.8.1"
   }
 }
